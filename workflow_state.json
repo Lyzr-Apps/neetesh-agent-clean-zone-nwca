@@ -1,0 +1,18 @@
+{
+  "agents": {
+    "neetesh_representative": {
+      "agent_id": "699f2423d0323866e4581dd5",
+      "name": "Neetesh Representative Agent",
+      "has_voice": true,
+      "has_knowledge_base": true,
+      "rag_id": "699f2405a098de59fa401aa8"
+    }
+  },
+  "knowledge_bases": {
+    "neetesh_tech_kb": {
+      "rag_id": "699f2405a098de59fa401aa8",
+      "name": "Neetesh Tech KB",
+      "source": "https://www.neetesh.tech"
+    }
+  }
+}

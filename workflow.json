@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Inbound Message/Call",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "neetesh_agent",
+      "type": "Agent",
+      "label": "Neetesh Representative Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Channel Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "neetesh_agent"
+    },
+    {
+      "source": "neetesh_agent",
+      "target": "output_node"
+    }
+  ]
+}
